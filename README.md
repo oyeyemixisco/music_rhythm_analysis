@@ -4,6 +4,10 @@ A small research prototype for analysing rhythm and acoustic features of music. 
 
 <img width="3584" height="2240" alt="image" src="https://github.com/user-attachments/assets/975784c7-110e-48fd-bdef-920e6d930650" />
 
+SIgnal
+<img width="3584" height="2240" alt="image" src="https://github.com/user-attachments/assets/5634bc05-83e6-420a-a5cd-507603e44993" />
+
+
 
 ## Quick start
 
