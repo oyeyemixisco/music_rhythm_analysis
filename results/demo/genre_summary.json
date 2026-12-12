@@ -1,0 +1,9 @@
+[
+  {
+    "genre": "demo",
+    "tracks": 10,
+    "mean_tempo_bpm": 104.34,
+    "tempo_estimates": 10,
+    "mean_onsets_per_second": 2.058
+  }
+]

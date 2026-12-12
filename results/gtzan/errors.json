@@ -1,0 +1,202 @@
+[
+  {
+    "file": "data/genres_original/blues/._blues.00044.wav",
+    "error": "Error opening 'data/genres_original/blues/._blues.00044.wav': Format not recognised."
+  },
+  {
+    "file": "data/genres_original/blues/._blues.00050.wav",
+    "error": "Error opening 'data/genres_original/blues/._blues.00050.wav': Format not recognised."
+  },
+  {
+    "file": "data/genres_original/blues/._blues.00078.wav",
+    "error": "Error opening 'data/genres_original/blues/._blues.00078.wav': Format not recognised."
+  },
+  {
+    "file": "data/genres_original/blues/._blues.00087.wav",
+    "error": "Error opening 'data/genres_original/blues/._blues.00087.wav': Format not recognised."
+  },
+  {
+    "file": "data/genres_original/blues/._blues.00093.wav",
+    "error": "Error opening 'data/genres_original/blues/._blues.00093.wav': Format not recognised."
+  },
+  {
+    "file": "data/genres_original/classical/._classical.00045.wav",
+    "error": "Error opening 'data/genres_original/classical/._classical.00045.wav': Format not recognised."
+  },
+  {
+    "file": "data/genres_original/classical/._classical.00051.wav",
+    "error": "Error opening 'data/genres_original/classical/._classical.00051.wav': Format not recognised."
+  },
+  {
+    "file": "data/genres_original/classical/._classical.00079.wav",
+    "error": "Error opening 'data/genres_original/classical/._classical.00079.wav': Format not recognised."
+  },
+  {
+    "file": "data/genres_original/classical/._classical.00086.wav",
+    "error": "Error opening 'data/genres_original/classical/._classical.00086.wav': Format not recognised."
+  },
+  {
+    "file": "data/genres_original/classical/._classical.00092.wav",
+    "error": "Error opening 'data/genres_original/classical/._classical.00092.wav': Format not recognised."
+  },
+  {
+    "file": "data/genres_original/country/._country.00062.wav",
+    "error": "Error opening 'data/genres_original/country/._country.00062.wav': Format not recognised."
+  },
+  {
+    "file": "data/genres_original/country/._country.00063.wav",
+    "error": "Error opening 'data/genres_original/country/._country.00063.wav': Format not recognised."
+  },
+  {
+    "file": "data/genres_original/country/._country.00076.wav",
+    "error": "Error opening 'data/genres_original/country/._country.00076.wav': Format not recognised."
+  },
+  {
+    "file": "data/genres_original/country/._country.00077.wav",
+    "error": "Error opening 'data/genres_original/country/._country.00077.wav': Format not recognised."
+  },
+  {
+    "file": "data/genres_original/country/._country.00088.wav",
+    "error": "Error opening 'data/genres_original/country/._country.00088.wav': Format not recognised."
+  },
+  {
+    "file": "data/genres_original/disco/._disco.00046.wav",
+    "error": "Error opening 'data/genres_original/disco/._disco.00046.wav': Format not recognised."
+  },
+  {
+    "file": "data/genres_original/disco/._disco.00052.wav",
+    "error": "Error opening 'data/genres_original/disco/._disco.00052.wav': Format not recognised."
+  },
+  {
+    "file": "data/genres_original/disco/._disco.00084.wav",
+    "error": "Error opening 'data/genres_original/disco/._disco.00084.wav': Format not recognised."
+  },
+  {
+    "file": "data/genres_original/disco/._disco.00085.wav",
+    "error": "Error opening 'data/genres_original/disco/._disco.00085.wav': Format not recognised."
+  },
+  {
+    "file": "data/genres_original/disco/._disco.00091.wav",
+    "error": "Error opening 'data/genres_original/disco/._disco.00091.wav': Format not recognised."
+  },
+  {
+    "file": "data/genres_original/hiphop/._hiphop.00009.wav",
+    "error": "Error opening 'data/genres_original/hiphop/._hiphop.00009.wav': Format not recognised."
+  },
+  {
+    "file": "data/genres_original/hiphop/._hiphop.00022.wav",
+    "error": "Error opening 'data/genres_original/hiphop/._hiphop.00022.wav': Format not recognised."
+  },
+  {
+    "file": "data/genres_original/hiphop/._hiphop.00023.wav",
+    "error": "Error opening 'data/genres_original/hiphop/._hiphop.00023.wav': Format not recognised."
+  },
+  {
+    "file": "data/genres_original/hiphop/._hiphop.00036.wav",
+    "error": "Error opening 'data/genres_original/hiphop/._hiphop.00036.wav': Format not recognised."
+  },
+  {
+    "file": "data/genres_original/hiphop/._hiphop.00037.wav",
+    "error": "Error opening 'data/genres_original/hiphop/._hiphop.00037.wav': Format not recognised."
+  },
+  {
+    "file": "data/genres_original/jazz/._jazz.00001.wav",
+    "error": "Error opening 'data/genres_original/jazz/._jazz.00001.wav': Format not recognised."
+  },
+  {
+    "file": "data/genres_original/jazz/._jazz.00002.wav",
+    "error": "Error opening 'data/genres_original/jazz/._jazz.00002.wav': Format not recognised."
+  },
+  {
+    "file": "data/genres_original/jazz/._jazz.00003.wav",
+    "error": "Error opening 'data/genres_original/jazz/._jazz.00003.wav': Format not recognised."
+  },
+  {
+    "file": "data/genres_original/jazz/._jazz.00016.wav",
+    "error": "Error opening 'data/genres_original/jazz/._jazz.00016.wav': Format not recognised."
+  },
+  {
+    "file": "data/genres_original/jazz/._jazz.00017.wav",
+    "error": "Error opening 'data/genres_original/jazz/._jazz.00017.wav': Format not recognised."
+  },
+  {
+    "file": "data/genres_original/metal/._metal.00009.wav",
+    "error": "Error opening 'data/genres_original/metal/._metal.00009.wav': Format not recognised."
+  },
+  {
+    "file": "data/genres_original/metal/._metal.00022.wav",
+    "error": "Error opening 'data/genres_original/metal/._metal.00022.wav': Format not recognised."
+  },
+  {
+    "file": "data/genres_original/metal/._metal.00023.wav",
+    "error": "Error opening 'data/genres_original/metal/._metal.00023.wav': Format not recognised."
+  },
+  {
+    "file": "data/genres_original/metal/._metal.00036.wav",
+    "error": "Error opening 'data/genres_original/metal/._metal.00036.wav': Format not recognised."
+  },
+  {
+    "file": "data/genres_original/metal/._metal.00037.wav",
+    "error": "Error opening 'data/genres_original/metal/._metal.00037.wav': Format not recognised."
+  },
+  {
+    "file": "data/genres_original/pop/._pop.00026.wav",
+    "error": "Error opening 'data/genres_original/pop/._pop.00026.wav': Format not recognised."
+  },
+  {
+    "file": "data/genres_original/pop/._pop.00027.wav",
+    "error": "Error opening 'data/genres_original/pop/._pop.00027.wav': Format not recognised."
+  },
+  {
+    "file": "data/genres_original/pop/._pop.00030.wav",
+    "error": "Error opening 'data/genres_original/pop/._pop.00030.wav': Format not recognised."
+  },
+  {
+    "file": "data/genres_original/pop/._pop.00032.wav",
+    "error": "Error opening 'data/genres_original/pop/._pop.00032.wav': Format not recognised."
+  },
+  {
+    "file": "data/genres_original/pop/._pop.00033.wav",
+    "error": "Error opening 'data/genres_original/pop/._pop.00033.wav': Format not recognised."
+  },
+  {
+    "file": "data/genres_original/reggae/._reggae.00043.wav",
+    "error": "Error opening 'data/genres_original/reggae/._reggae.00043.wav': Format not recognised."
+  },
+  {
+    "file": "data/genres_original/reggae/._reggae.00056.wav",
+    "error": "Error opening 'data/genres_original/reggae/._reggae.00056.wav': Format not recognised."
+  },
+  {
+    "file": "data/genres_original/reggae/._reggae.00057.wav",
+    "error": "Error opening 'data/genres_original/reggae/._reggae.00057.wav': Format not recognised."
+  },
+  {
+    "file": "data/genres_original/reggae/._reggae.00080.wav",
+    "error": "Error opening 'data/genres_original/reggae/._reggae.00080.wav': Format not recognised."
+  },
+  {
+    "file": "data/genres_original/reggae/._reggae.00094.wav",
+    "error": "Error opening 'data/genres_original/reggae/._reggae.00094.wav': Format not recognised."
+  },
+  {
+    "file": "data/genres_original/rock/._rock.00004.wav",
+    "error": "Error opening 'data/genres_original/rock/._rock.00004.wav': Format not recognised."
+  },
+  {
+    "file": "data/genres_original/rock/._rock.00005.wav",
+    "error": "Error opening 'data/genres_original/rock/._rock.00005.wav': Format not recognised."
+  },
+  {
+    "file": "data/genres_original/rock/._rock.00011.wav",
+    "error": "Error opening 'data/genres_original/rock/._rock.00011.wav': Format not recognised."
+  },
+  {
+    "file": "data/genres_original/rock/._rock.00038.wav",
+    "error": "Error opening 'data/genres_original/rock/._rock.00038.wav': Format not recognised."
+  },
+  {
+    "file": "data/genres_original/rock/._rock.00039.wav",
+    "error": "Error opening 'data/genres_original/rock/._rock.00039.wav': Format not recognised."
+  }
+]

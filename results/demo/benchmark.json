@@ -1,0 +1,18 @@
+{
+  "tracks": 10,
+  "estimated": 10,
+  "tempo_mae_bpm": 18.3,
+  "within_5_percent": 0.8,
+  "ground_truth_bpm": {
+    "beat_72_noise_0.wav": 72,
+    "beat_72_noise_0.025.wav": 72,
+    "beat_90_noise_0.wav": 90,
+    "beat_90_noise_0.025.wav": 90,
+    "beat_120_noise_0.wav": 120,
+    "beat_120_noise_0.025.wav": 120,
+    "beat_150_noise_0.wav": 150,
+    "beat_150_noise_0.025.wav": 150,
+    "beat_180_noise_0.wav": 180,
+    "beat_180_noise_0.025.wav": 180
+  }
+}

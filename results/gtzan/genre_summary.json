@@ -1,0 +1,72 @@
+[
+  {
+    "genre": "blues",
+    "tracks": 5,
+    "mean_tempo_bpm": 102.91,
+    "tempo_estimates": 4,
+    "mean_onsets_per_second": 3.412
+  },
+  {
+    "genre": "classical",
+    "tracks": 5,
+    "mean_tempo_bpm": 140.81,
+    "tempo_estimates": 5,
+    "mean_onsets_per_second": 2.755
+  },
+  {
+    "genre": "country",
+    "tracks": 5,
+    "mean_tempo_bpm": 121.27,
+    "tempo_estimates": 5,
+    "mean_onsets_per_second": 3.385
+  },
+  {
+    "genre": "disco",
+    "tracks": 5,
+    "mean_tempo_bpm": 93.01,
+    "tempo_estimates": 5,
+    "mean_onsets_per_second": 3.453
+  },
+  {
+    "genre": "hiphop",
+    "tracks": 5,
+    "mean_tempo_bpm": 118.68,
+    "tempo_estimates": 5,
+    "mean_onsets_per_second": 3.389
+  },
+  {
+    "genre": "jazz",
+    "tracks": 5,
+    "mean_tempo_bpm": 119.32,
+    "tempo_estimates": 5,
+    "mean_onsets_per_second": 2.012
+  },
+  {
+    "genre": "metal",
+    "tracks": 5,
+    "mean_tempo_bpm": 95.47,
+    "tempo_estimates": 5,
+    "mean_onsets_per_second": 4.42
+  },
+  {
+    "genre": "pop",
+    "tracks": 5,
+    "mean_tempo_bpm": 137.17,
+    "tempo_estimates": 5,
+    "mean_onsets_per_second": 3.233
+  },
+  {
+    "genre": "reggae",
+    "tracks": 5,
+    "mean_tempo_bpm": 102.74,
+    "tempo_estimates": 5,
+    "mean_onsets_per_second": 3.987
+  },
+  {
+    "genre": "rock",
+    "tracks": 5,
+    "mean_tempo_bpm": 118.6,
+    "tempo_estimates": 5,
+    "mean_onsets_per_second": 2.559
+  }
+]
