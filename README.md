@@ -2,6 +2,9 @@
 
 A small research prototype for analysing rhythm and acoustic features of music. It accepts a single audio file or recursively scans a directory of genre-labelled audio files. It produces CSV and JSON exports, per-track plots, a group summary and a standalone HTML dashboard.
 
+<img width="3584" height="2240" alt="image" src="https://github.com/user-attachments/assets/975784c7-110e-48fd-bdef-920e6d930650" />
+
+
 ## Quick start
 
 Python 3.10+ recommended.
